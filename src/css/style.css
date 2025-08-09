@@ -1,0 +1,66 @@
+main {
+  background-color: hsl(0, 0%, 8%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: "inter", sans-serif;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  background-color: hsl(0, 0%, 12%);
+  height: 650px;
+  width: 380px;
+  border-radius: 15px;
+}
+
+.avatar {
+  align-self: center;
+  margin: 40px 24px 24px 24px;
+}
+
+.avatar img {
+  border-radius: 100px;
+  width: 90px;
+}
+
+h2 {
+  color: hsl(0, 0%, 100%);
+  text-align: center;
+  font-weight: 500;
+  font-size: 26px;
+  margin: 0 10px 10px 10px;
+}
+
+p {
+  color: hsl(75, 94%, 57%);
+  text-align: center;
+}
+
+span {
+  color: hsl(0, 0%, 80%);
+  text-align: center;
+  margin: 30px 0 20px 0;
+  font-weight: 300;
+}
+
+ul li a {
+  background-color: hsl(0, 0%, 20%);
+  display: flex;
+  margin: 15px 50px 10px 40px;
+  color: hsl(0, 0%, 100%);
+  justify-content: center;
+  height: 50px;
+  width: 300px;
+  align-items: center;
+  border-radius: 10px;
+}
+
+ul li a:hover {
+    cursor: pointer;
+    background-color: hsl(75, 94%, 57%);
+    transition: 0.3s;
+}
